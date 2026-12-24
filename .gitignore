@@ -1,0 +1,9 @@
+# Build artifacts & local credentials
+secrets.h
+*.local
+*_build/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

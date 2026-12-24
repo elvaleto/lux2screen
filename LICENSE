@@ -1,0 +1,19 @@
+lux2screen — Binary Distribution License
+========================================
+
+Copyright (c) 2026 elvaleto. All rights reserved.
+
+The lux2screen application for Windows is distributed as closed-source freeware
+via compiled release packages in GitHub Releases.
+
+- You may download and use unmodified release packages free of charge for
+  personal or non-commercial use.
+- Redistribution of unmodified release archives with attribution is permitted.
+- Reverse engineering, decompilation, modification of binaries, or commercial
+  resale without explicit permission from the author is not permitted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED.
+
+Open-source companion microcontroller firmwares are maintained separately under
+the MIT License at https://github.com/elvaleto/lux2screen-firmware.
